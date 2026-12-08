@@ -1,0 +1,7 @@
+# Build outputs
+*.exe
+expense_tracker
+*.o
+
+# Personal expense data (may contain private information)
+expenses.txt
